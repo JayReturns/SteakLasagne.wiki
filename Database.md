@@ -4,10 +4,11 @@
 # Interaction
 
 # Credentials
-| Type         | Value                                   |
-|:-------------|:----------------------------------------|
-| Database URL | mysql://mysql05.manitu.net:3306/db79025 |
-| Port         | 3306                                    |
-| Username     | u79025                                  |
-| Password     | ask @alexschmitz222                     |
+| Type          | Value                                   |
+|:--------------|:----------------------------------------|
+| Database Type | MariaDB                                 |
+| Database URL  | mysql://mysql05.manitu.net:3306/db79025 |
+| Port          | 3306                                    |
+| Username      | u79025                                  |
+| Password      | ask @alexschmitz222                     |
 
