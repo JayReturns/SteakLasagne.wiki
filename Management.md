@@ -1,2 +1,3 @@
 # Strukturplan
-![Strukturplan drawio](https://user-images.githubusercontent.com/25531620/164431817-347d81d6-26d5-4eb1-8aa5-a99c710efd02.png)
+![Strukturplan drawio](https://user-images.githubusercontent.com/25531620/164451943-89db780d-b908-4c56-94b6-91e4b3b3df55.png)
+
