@@ -19,12 +19,12 @@ Betrieb: Dokumentation der API mit Swagger
 Tests: Code-Tests in Pipeline und Testing von „menschlichen“ Testern  
 Projektplanung: Phasen in GitHub Milestones, Weekly Reporting  
 
-## Risikomanagement
+# Risikomanagement
 (Siehe Excel-Liste)  
 [Risiko-Management.xlsx](https://github.com/JayReturns/SteakLasagne/files/8630887/Risiko-Management.xlsx)
 
-## Teambildung
-### Zwecke der Teambildung
+# Teambildung
+## Zwecke der Teambildung
 • Erhöhte Team-Motivation durch bessere zwischenmenschliche Beziehungen  
 • Bessere Zusammenarbeit durch vertrautere und positive Atmosphäre  
 • Höhere Bereitschaft zur Ansprache von Konflikten und Problemen  
@@ -33,12 +33,12 @@ Projektplanung: Phasen in GitHub Milestones, Weekly Reporting
 • Verbesserte Kooperationsgemeinschaft  
 • Erhöhte Arbeitseffizienz des Teams  
 • Abbau von Berührungsängsten  
-### Aktionen bei persönlichem Kontakt
+## Aktionen bei persönlichem Kontakt
 • Teamsport  
 • Gemeinsamer Ausflug / Reise  
 • Freizeitaktivitäten wie Paintball, Bowling, Schwimmen etc.  
 • Gemeinsam essen gehen  
-### Aktionen bei virtuellem Kontakt
+## Aktionen bei virtuellem Kontakt
 • Gemeinsames Spielen von Online-Spielen wie skribbl.io, Gartic Phone, etc.  
 • Gemeinschaftsprojekt starten wie Minecraft Server, Strategie-Spiel, etc  
 • Ausgeprägte virtuelle Gesprächsrunden  
