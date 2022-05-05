@@ -15,3 +15,7 @@ Betrieb: Dokumentation der API mit Swagger
 Tests: Code-Tests in Pipeline und Testing von „menschlichen“ Testern  
 Projektplanung: Phasen in GitHub Milestones, Weekly Reporting  
 
+## Risikomanagement
+(Siehe Excel-Liste)  
+[Risiko-Management.xlsx](https://github.com/JayReturns/SteakLasagne/files/8630887/Risiko-Management.xlsx)
+
