@@ -19,3 +19,24 @@ Projektplanung: Phasen in GitHub Milestones, Weekly Reporting
 (Siehe Excel-Liste)  
 [Risiko-Management.xlsx](https://github.com/JayReturns/SteakLasagne/files/8630887/Risiko-Management.xlsx)
 
+## Teambildung
+### Zwecke der Teambildung
+• Erhöhte Team-Motivation durch bessere zwischenmenschliche Beziehungen  
+• Bessere Zusammenarbeit durch vertrautere und positive Atmosphäre  
+• Höhere Bereitschaft zur Ansprache von Konflikten und Problemen  
+• Stärkerer Zusammenhalt durch gemeinsame Erfolge  
+• Erreichen eines Zieles in arbeitsteiliger Verantwortung  
+• Verbesserte Kooperationsgemeinschaft  
+• Erhöhte Arbeitseffizienz des Teams  
+• Abbau von Berührungsängsten  
+### Aktionen bei persönlichem Kontakt
+• Teamsport  
+• Gemeinsamer Ausflug / Reise  
+• Freizeitaktivitäten wie Paintball, Bowling, Schwimmen etc.  
+• Gemeinsam essen gehen  
+### Aktionen bei virtuellem Kontakt
+• Gemeinsames Spielen von Online-Spielen wie skribbl.io, Gartic Phone, etc.  
+• Gemeinschaftsprojekt starten wie Minecraft Server, Strategie-Spiel, etc  
+• Ausgeprägte virtuelle Gesprächsrunden  
+
+
