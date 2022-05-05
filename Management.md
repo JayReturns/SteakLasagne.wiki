@@ -5,11 +5,15 @@
 
 ## Lastenheft
 Überblick: Erstellung einer Software zum Tracken der Finanzen / Ausgaben / Einnahmen  
+Ist-Aufnahme: Keine Systemlandschaft, Infrastruktur o.ä. vorhanden  
+Schnittstellen: Benutzerkontensteuerung über Keycloak, Graphen mit chart.js, MariaDB-Datenbank  
 Sollzustand: WebService für alle erreichbar  
-Qualitätssicherung: Kontinuierliche Tests (Integriert & Von Testern)  
-Betrieb: Dokumentation der Rest-API  
+Sachliches Projektumfeld: Branchmodell nach GitFlow  
+Qualitätssicherung: Kontinuierliche Tests (Integriert & Von Testern), Vier-Augen-Prinzip für Abnahme von Änderungen & Entwicklungen  
+Betrieb: Dokumentation der Rest-API
 
 ## Pflichtenheft
+Test: Regelmäßige Code-Tests und Tests von außenstehenden Nicht-Entwicklern  
 Roll-Out: GitHub Pages, Anbindung an eigenen Server  
 Betrieb: Dokumentation der API mit Swagger  
 Tests: Code-Tests in Pipeline und Testing von „menschlichen“ Testern  
