@@ -43,4 +43,10 @@ Projektplanung: Phasen in GitHub Milestones, Weekly Reporting
 • Gemeinschaftsprojekt starten wie Minecraft Server, Strategie-Spiel, etc  
 • Ausgeprägte virtuelle Gesprächsrunden  
 
+# Kriesenvorbereitung
+[Kriesenvorbereitung.pptx](https://github.com/JayReturns/SteakLasagne/files/8679071/Kriesenvorbereitung.pptx)
+
+
+
+
 
