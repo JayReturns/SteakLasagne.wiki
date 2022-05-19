@@ -21,7 +21,7 @@ Projektplanung: Phasen in GitHub Milestones, Weekly Reporting
 
 # Risikomanagement
 (Siehe Excel-Liste)  
-[Risiko-Management.xlsx](https://github.com/JayReturns/SteakLasagne/files/8630887/Risiko-Management.xlsx)
+[Risiko-Management.xlsx](https://github.com/JayReturns/SteakLasagne/files/8727582/Risiko-Management.xlsx)
 
 # Teambildung
 ## Zwecke der Teambildung
