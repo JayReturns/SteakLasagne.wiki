@@ -46,7 +46,8 @@ Projektplanung: Phasen in GitHub Milestones, Weekly Reporting
 # Kriesenvorbereitung
 [Kriesenvorbereitung.pptx](https://github.com/JayReturns/SteakLasagne/files/8679071/Kriesenvorbereitung.pptx)
 
+# Aufwände
 
-
-
+[Aufwaende.xlsx](https://github.com/JayReturns/SteakLasagne/files/8738240/Aufwaende.xlsx)
+[Aufwaende.pdf](https://github.com/JayReturns/SteakLasagne/files/8738249/Aufwaende.pdf)
 
