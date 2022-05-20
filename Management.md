@@ -51,7 +51,7 @@ Projektplanung: Phasen in GitHub Milestones, Weekly Reporting
 [Aufwaende.xlsx](https://github.com/JayReturns/SteakLasagne/files/8738515/Aufwaende.xlsx)  
 [Aufwaende.pdf](https://github.com/JayReturns/SteakLasagne/files/8738516/Aufwaende.pdf)
 
-# Earned Value Analyse
+# Earned Value Analyse / Projektfortschritt
 [EVA.xlsx](https://github.com/JayReturns/SteakLasagne/files/8738264/EVA.xlsx)  
 [EVA.pdf](https://github.com/JayReturns/SteakLasagne/files/8738266/EVA.pdf)
 
